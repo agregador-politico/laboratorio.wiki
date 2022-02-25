@@ -4,7 +4,7 @@
 
 ### Funil de conversão
 
-|            |teste twitter 1 | teste instagram 2 |
+|            |teste twitter 1 (21/02) | teste instagram 2 (22-23/02) |
 |------------|---|---|
 | alcance | 793 | 539 |
 | acessos    | 27 (3,4%) | 14 (2,5%)  |
