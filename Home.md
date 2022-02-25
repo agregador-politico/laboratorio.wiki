@@ -2,7 +2,7 @@
 
 [agregadorpolitico.com](agregadorpolitico.com)
 
-### Fluxo de conversão
+### Funil de conversão
 
 |            |teste twitter 1 | teste instagram 2 |
 |------------|---|---|
